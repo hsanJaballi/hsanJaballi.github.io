@@ -1,0 +1,77 @@
+@font-face {
+  font-family: "Supply Mono";
+  src: url("/fonts/SupplyMono/Supply-UltraLight.otf") format("opentype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Supply Mono";
+  src: url("/fonts/SupplyMono/Supply-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Supply Mono";
+  src: url("/fonts/SupplyMono/Supply-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Supply Mono";
+  src: url("/fonts/SupplyMono/Supply-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Supply Mono";
+  src: url("/fonts/SupplyMono/Supply-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+*,
+html {
+  margin: 0;
+  padding: 0;
+  direction: rtl;
+  box-sizing: border-box;
+}
+
+body {
+  color: #323130;
+  background-color: #faf9f8;
+  font-family: "Supply Mono", "Cairo", Arial, Helvetica, sans-serif;
+}
+
+h1 {
+  width: max-content;
+}
+
+.headings {
+  padding: 0.5rem;
+  border: 2px solid #323130;
+}
+
+.with-pronouns {
+  position: relative;
+}
+
+.with-pronouns::after {
+  content: "He/Him";
+  position: absolute;
+  top: 0;
+  left: -20%;
+  font-size: 0.83rem;
+  width: auto;
+  height: auto;
+  padding: 0.1rem 0.25rem;
+}
