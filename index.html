@@ -1,33 +1,339 @@
 <!doctype html>
-<html lang="ar">
+<html lang="ar" dir="ltr">
   <head>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>حسن جابلي</title>
+    <title>Hsan Jaballi</title>
     <link href="https://fonts.googleapis.com/css?family=Cairo" rel="stylesheet" />
     <link rel="stylesheet" href="/src/css/base.css" />
   </head>
 
   <body>
-    <header></header>
+    <div class="layout">
+      <aside class="sidebar">
+        <header class="sidebar__header">
+          <p class="sidebar__name">Hassan Jaballi</p>
+          <p class="sidebar__title">Product Engineer</p>
 
-    <main>
-      <div class="headings">
-        <h1 class="with-pronouns">حسن جابلي</h1>
-        <h3>[huh-saaan ja-ba-lee] 💬</h3>
-      </div>
-      <div class="repositories">
-        <div id="repositories-items"></div>
-      </div>
-    </main>
+          <nav class="sidebar__nav" aria-label="Primary">
+            <button
+              class="sidebar__nav-btn"
+              type="button"
+              aria-expanded="false"
+              aria-controls="sidebar-panel-contact"
+            >
+              Contact
+            </button>
+            <button
+              class="sidebar__nav-btn"
+              type="button"
+              aria-expanded="false"
+              aria-controls="sidebar-panel-about"
+            >
+              About
+            </button>
+          </nav>
 
-    <footer>
-      <p></p>
-    </footer>
+          <div class="sidebar__panels">
+            <div class="sidebar__panel" id="sidebar-panel-contact" hidden>
+              <div class="sidebar__panel-inner">
+                <div class="sidebar__contact-group">
+                  <p class="sidebar__contact-label">EMAIL</p>
+                  <a class="sidebar__contact-link" href="mailto:hsan.jaballi@gmail.com"
+                    >HSAN.JABALLI@GMAIL.COM</a
+                  >
+                </div>
+                <div class="sidebar__contact-group">
+                  <p class="sidebar__contact-label">LINKEDIN</p>
+                  <a
+                    class="sidebar__contact-link"
+                    href="https://www.linkedin.com/in/hsan-jaballi"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >HSAN-JABALLI</a
+                  >
+                </div>
+                <div class="sidebar__contact-group">
+                  <p class="sidebar__contact-label">GITHUB</p>
+                  <a
+                    class="sidebar__contact-link"
+                    href="https://github.com/hsanJaballi"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >hsanJaballi</a
+                  >
+                </div>
+                <p class="sidebar__contact-label">BASED IN SIDI BOUZID, TUNISIA</p>
+              </div>
+            </div>
+            <div class="sidebar__panel" id="sidebar-panel-about" hidden>
+              <div class="sidebar__panel-inner">
+                <p class="sidebar__panel-text">
+                  Product designer with 6+ years of experience helping edtech, HRtech, and
+                  e-commerce companies translate unclear, complex B2B and B2C product requirements
+                  into buildable, high-impact solutions without compromising the craft and
+                  performance.
+                </p>
+              </div>
+            </div>
+          </div>
+        </header>
 
-    <script src="/src/js/components/icons/arrow.icon.js"></script>
-    <script src="/src/js/components/repository.item.js"></script>
-    <script src="/src/js/script.js"></script>
+        <section class="sidebar__projects" aria-label="Projects">
+          <div class="sidebar__category">
+            <label class="sidebar__category-label" for="project-category">Category</label>
+            <div class="sidebar__category-control">
+              <select
+                class="sidebar__category-select"
+                id="project-category"
+                name="project-category"
+              >
+                <option value="all">All</option>
+                <option value="product">Product</option>
+                <option value="design">Design</option>
+                <option value="development">Development</option>
+              </select>
+              <svg
+                class="sidebar__category-caret"
+                viewBox="0 0 10 6"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M1 1l4 4 4-4" />
+              </svg>
+            </div>
+          </div>
+
+          <hr class="sidebar__divider" />
+
+          <div class="sidebar__projects-head">
+            <span class="sidebar__projects-heading">Selected</span>
+            <span class="sidebar__projects-heading">Works</span>
+          </div>
+
+          <ul class="sidebar__project-list">
+            <li class="sidebar__project-item" style="--i: 0" data-category="product">
+              <button
+                class="sidebar__project"
+                type="button"
+                aria-pressed="false"
+                aria-controls="project-01"
+              >
+                <span class="sidebar__project-no">01</span>
+                <span class="sidebar__project-name">Project One</span>
+              </button>
+            </li>
+            <li class="sidebar__project-item" style="--i: 1" data-category="design">
+              <button
+                class="sidebar__project"
+                type="button"
+                aria-pressed="false"
+                aria-controls="project-02"
+              >
+                <span class="sidebar__project-no">02</span>
+                <span class="sidebar__project-name">Project Two</span>
+              </button>
+            </li>
+            <li class="sidebar__project-item" style="--i: 2" data-category="development">
+              <button
+                class="sidebar__project"
+                type="button"
+                aria-pressed="false"
+                aria-controls="project-03"
+              >
+                <span class="sidebar__project-no">03</span>
+                <span class="sidebar__project-name">Project Three</span>
+              </button>
+            </li>
+            <li class="sidebar__project-item" style="--i: 3" data-category="design">
+              <button
+                class="sidebar__project"
+                type="button"
+                aria-pressed="false"
+                aria-controls="project-mc"
+              >
+                <span class="sidebar__project-no">04</span>
+                <span class="sidebar__project-name">MC | Menuiserie Chokri</span>
+              </button>
+            </li>
+          </ul>
+
+          <hr class="sidebar__divider" />
+        </section>
+      </aside>
+
+      <main class="project-view" aria-live="polite">
+        <article class="project-view__content" id="project-01" hidden>
+          <div class="project-view__heading">
+            <h2 class="project-view__title">Project One</h2>
+            <p class="project-view__type"><span>type</span><span>product</span></p>
+          </div>
+          <p class="project-view__text">Project one description.</p>
+        </article>
+        <article class="project-view__content" id="project-02" hidden>
+          <div class="project-view__heading">
+            <h2 class="project-view__title">Project Two</h2>
+            <p class="project-view__type"><span>type</span><span>design</span></p>
+          </div>
+          <p class="project-view__text">Project two description.</p>
+        </article>
+        <article class="project-view__content" id="project-03" hidden>
+          <div class="project-view__heading">
+            <h2 class="project-view__title">Project Three</h2>
+            <p class="project-view__type"><span>type</span><span>development</span></p>
+          </div>
+          <p class="project-view__text">Project three description.</p>
+        </article>
+        <article class="project-view__content" id="project-mc" hidden>
+          <div class="project-view__heading">
+            <h2 class="project-view__title">MC | Menuiserie Chokri</h2>
+            <p class="project-view__type"><span>type</span><span>design</span></p>
+          </div>
+          <div class="project-view__images">
+            <img
+              class="project-view__image"
+              src="/images/projects/mc/image-1.webp"
+              alt="MC project image 1"
+            />
+            <img
+              class="project-view__image"
+              src="/images/projects/mc/image-2.webp"
+              alt="MC project image 2"
+            />
+            <img
+              class="project-view__image"
+              src="/images/projects/mc/image-3.webp"
+              alt="MC project image 3"
+            />
+          </div>
+        </article>
+      </main>
+    </div>
+
+    <script>
+      (() => {
+        const navButtons = document.querySelectorAll(".sidebar__nav-btn");
+        const panels = document.querySelectorAll(".sidebar__panel");
+        const closeDelay = 240;
+
+        const setParam = (key, value) => {
+          const url = new URL(window.location);
+          if (value) url.searchParams.set(key, value);
+          else url.searchParams.delete(key);
+          history.replaceState({}, "", url);
+        };
+
+        const closePanel = (panel) => {
+          panel.classList.remove("is-open");
+          window.setTimeout(() => {
+            if (!panel.classList.contains("is-open")) {
+              panel.hidden = true;
+            }
+          }, closeDelay);
+        };
+
+        const openPanel = (panel) => {
+          panel.hidden = false;
+          requestAnimationFrame(() => {
+            panel.classList.add("is-open");
+          });
+        };
+
+        navButtons.forEach((button) => {
+          button.addEventListener("click", () => {
+            const panelId = button.getAttribute("aria-controls");
+            const panel = document.getElementById(panelId);
+            const isOpen = button.getAttribute("aria-expanded") === "true";
+            const navKey = panelId.replace("sidebar-panel-", "");
+
+            navButtons.forEach((btn) => btn.setAttribute("aria-expanded", "false"));
+            panels.forEach((p) => {
+              if (p !== panel) closePanel(p);
+            });
+
+            if (!panel) return;
+
+            if (isOpen) {
+              closePanel(panel);
+              setParam("nav", null);
+            } else {
+              button.setAttribute("aria-expanded", "true");
+              openPanel(panel);
+              setParam("nav", navKey);
+            }
+          });
+        });
+
+        const projectButtons = document.querySelectorAll(".sidebar__project");
+        const projectContents = document.querySelectorAll(".project-view__content");
+        const categorySelect = document.getElementById("project-category");
+        const projectItems = document.querySelectorAll(".sidebar__project-item");
+
+        const highlightProjects = (category) => {
+          projectItems.forEach((item) => {
+            const name = item.querySelector(".sidebar__project-name");
+            const match = category !== "all" && item.dataset.category === category;
+            name.classList.toggle("sidebar__project-name--highlighted", match);
+          });
+        };
+
+        categorySelect.addEventListener("change", (event) => {
+          highlightProjects(event.target.value);
+        });
+
+        highlightProjects(categorySelect.value);
+
+        projectButtons.forEach((button) => {
+          button.addEventListener("click", () => {
+            const contentId = button.getAttribute("aria-controls");
+            const content = document.getElementById(contentId);
+            const isSelected = button.classList.contains("sidebar__project--selected");
+
+            projectButtons.forEach((btn) => {
+              btn.classList.remove("sidebar__project--selected");
+              btn.setAttribute("aria-pressed", "false");
+            });
+            projectContents.forEach((item) => {
+              item.hidden = true;
+            });
+
+            if (!isSelected && content) {
+              button.classList.add("sidebar__project--selected");
+              button.setAttribute("aria-pressed", "true");
+              content.hidden = false;
+              setParam("project", contentId);
+            } else {
+              setParam("project", null);
+            }
+          });
+        });
+
+        const params = new URLSearchParams(window.location.search);
+
+        const navParam = params.get("nav");
+        if (navParam) {
+          const panel = document.getElementById(`sidebar-panel-${navParam}`);
+          const navButton = panel ? document.querySelector(`[aria-controls="${panel.id}"]`) : null;
+          if (navButton && panel) {
+            navButton.setAttribute("aria-expanded", "true");
+            openPanel(panel);
+          }
+        }
+
+        const projectParam = params.get("project");
+        if (projectParam) {
+          const content = document.getElementById(projectParam);
+          const projectButton = content
+            ? document.querySelector(`.sidebar__project[aria-controls="${content.id}"]`)
+            : null;
+          if (projectButton && content) {
+            projectButton.classList.add("sidebar__project--selected");
+            projectButton.setAttribute("aria-pressed", "true");
+            content.hidden = false;
+          }
+        }
+      })();
+    </script>
   </body>
 </html>
